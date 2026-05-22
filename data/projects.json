@@ -1,0 +1,21 @@
+{
+  "title": "Projets",
+  "icon": "bi bi-kanban",
+  "list": [
+    {
+      "title": "Amélioration de la performance des barrages hydroélectriques par régulation de débit",
+      "url": "",
+      "description": "Projet individuel — Optimisation des performances des barrages hydroélectriques via un système de régulation de débit."
+    },
+    {
+      "title": "Projet RFID : Gestion de l'accès et des enregistrements",
+      "url": "",
+      "description": "Projet de groupe — Système de gestion d'accès basé sur RFID avec intégration Google Sheets et base de données."
+    },
+    {
+      "title": "Système IoT de Surveillance des Températures de Réfrigérateurs Industriels",
+      "url": "",
+      "description": "Projet de groupe — Application web IoT pour la surveillance en temps réel des températures avec alertes."
+    }
+  ]
+}

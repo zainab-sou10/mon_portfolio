@@ -1,0 +1,31 @@
+{
+  "title": "Compétences",
+  "panelId": "skill-panel",
+  "icon": "bi bi-list-check",
+  "list": [
+    {
+      "skill": "C",
+      "skillrating": 20
+    },
+    {
+      "skill": "Python",
+      "skillrating": 65
+    },
+    {
+      "skill": "HTML / CSS / JavaScript",
+      "skillrating": 50
+    },
+    {
+      "skill": "IoT & Arduino",
+      "skillrating": 35
+    },
+    {
+      "skill": "Bases de données",
+      "skillrating": 50
+    },
+    {
+      "skill": "Git & GitHub",
+      "skillrating": 40
+    }
+  ]
+}

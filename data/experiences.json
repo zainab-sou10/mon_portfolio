@@ -1,0 +1,22 @@
+{
+  "title": "Expériences",
+  "icon": "bi bi-briefcase",
+  "list": [
+    {
+      "position": "Membre d'équipe — Projet IoT",
+      "dates": "2026",
+      "company": "Projet académique de groupe",
+      "details": [
+        "Développement d'un système IoT de surveillance des températures de réfrigérateurs industriels."
+      ]
+    },
+    {
+      "position": "Membre d'équipe — Projet RFID",
+      "dates": "2026",
+      "company": "Projet académique de groupe",
+      "details": [
+        "Conception d'un système de gestion d'accès via RFID avec intégration Google Sheets et base de données."
+      ]
+    }
+  ]
+}

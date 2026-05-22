@@ -1,0 +1,436 @@
+<!doctype html>
+<html
+    lang="fr-FR"
+    class="m-auto  dark "
+><head>
+	<meta name="generator" content="Hugo 0.161.1"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  
+  <title>Zainab Soufary | Portfolio</title>
+  
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  />
+  <meta name="theme-color" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="//fonts.googleapis.com/css?family=Didact+Gothic%7CRoboto:400%7CRoboto+Mono"
+  />
+
+   
+  <link href="/main.css" rel="stylesheet" />
+  
+
+  <script>
+    const expandAccordion = (elem) => {
+      const allPanels = Array.from(document.querySelectorAll(".panel"));
+      const allAccordion = Array.from(document.querySelectorAll(".accordion"));
+
+      if (!elem.parentElement.classList.contains("active")) {
+        allAccordion.forEach((acc) => {
+          acc.classList.remove("active");
+        });
+        elem.parentElement.classList.add("active");
+        allPanels.forEach(function (elem) {
+          elem.style.maxHeight = null;
+        });
+        let activePanel = elem.parentElement.nextElementSibling;
+        if (
+          activePanel.id != "skill-panel" &&
+          document.querySelector("#skill-panel")
+        ) {
+          let skillBars = Array.from(
+            document.querySelectorAll("#skill-percent"),
+          );
+          skillBars.forEach((elem) => {
+            elem.style.width = "0";
+          });
+        }
+        activePanel.style.maxHeight = activePanel.scrollHeight + "px";
+      }
+    };
+  </script>
+
+  <script>
+    let html = document.querySelector("html");
+    let theme = window.localStorage.getItem("theme");
+
+    const setTheme = (theme) => {
+      html.classList.remove("light");
+      if (theme === "dark") {
+        html.classList.add("dark");
+        window.localStorage.setItem("theme", "dark");
+      } else {
+        html.classList.remove("dark");
+        window.localStorage.setItem("theme", "light");
+      }
+      fixThemeToggleIcon(theme);
+    };
+
+    const fixThemeToggleIcon = (theme) => {
+      let themeToggle = document.querySelector(".theme-toggle");
+      if (themeToggle) {
+        if (theme === "dark") {
+          themeToggle.classList.remove("bi-moon");
+          themeToggle.classList.add("bi-brightness-high");
+        } else {
+          themeToggle.classList.remove("bi-brightness-high");
+          themeToggle.classList.add("bi-moon");
+        }
+      }
+    };
+
+    if (theme == null) {
+      if (html.classList.contains("dark")) {
+        theme = "dark";
+      } else if (html.classList.contains("light")) {
+        theme = "light";
+      } else {
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)",
+        ).matches;
+        if (prefersDark) {
+          theme = "dark";
+        } else {
+          theme = "light";
+        }
+      }
+    }
+
+    setTheme(theme);
+
+    const toggleTheme = () => {
+      html.classList.contains("dark") ? setTheme("light") : setTheme("dark");
+    };
+
+    window.onload = () => {
+      fixThemeToggleIcon(theme);
+
+      let defaultActivePanel = document.querySelector(".accordion.active");
+      if (defaultActivePanel) {
+        defaultActivePanel.nextElementSibling.style.maxHeight =
+          defaultActivePanel.nextElementSibling.scrollHeight + "px";
+      }
+    };
+
+    window.onresize = () => {
+      let defaultActivePanel = document.querySelector(".accordion.active");
+      if (defaultActivePanel) {
+        defaultActivePanel.nextElementSibling.style.maxHeight =
+          defaultActivePanel.nextElementSibling.scrollHeight + "px";
+      }
+    };
+  </script>
+</head>
+<body class="h-screen p-2 m-auto max-w-4xl flex flex-col">
+    
+    <main class="grow">
+<div class="grid grid-cols-1 md:grid-cols-5 gap-2 sm py-2">
+  <div class="col-span-2">
+    <div class="bg-gray-300 dark:bg-darker drop-shadow-md p-2 rounded-t-lg">
+      <div class="flex flex-col justify-center">
+        <div
+  class="w-full p-2 flex justify-center align-middle profile-photo-container"
+>
+  <img
+    class="rounded-sm"
+    src="/images/Nature.jpg"
+    alt="Zainab Soufary"
+  />
+</div>
+
+        <div class="px-2 text-center"><h1 class="mb-0 font-normal">Zainab Soufary</h1>
+<h2 class="mb-0 font-normal">Étudiante en Systèmes Embarqués &amp; Services Numériques</h2>
+<h3 class="mb-4">Rabat, Maroc</h3>
+<div class="mb-4 flex flex-wrap justify-center">
+  
+  <div class="mx-2">
+    <a class="text-2xl" href="https://linkedin.com/in/zainab-soufary">
+      <i class="mt-1 bi bi-linkedin"></i>
+    </a>
+  </div>
+  
+  <div class="mx-2">
+    <a class="text-2xl" href="https://github.com/zainab-sou10">
+      <i class="mt-1 bi bi-github"></i>
+    </a>
+  </div>
+  
+  <div class="mx-2">
+    <a class="text-2xl" href="mailto:zsoufary@gmail.com">
+      <i class="mt-1 bi bi-envelope"></i>
+    </a>
+  </div>
+  
+</div>
+</div>
+      </div>
+    </div>
+    <footer class="text-sm text-center border-t border-gray-500  bg-gray-200 dark:bg-dark rounded-b-lg py-2 ">
+  <p class="markdownify"></p>
+  <p style="font-size:0px;">
+    <i>
+      <a href="https://github.com/darshanbaral/aafu">
+        aafu
+      </a>
+    </i>
+    by
+    <a href="https://www.darshanbaral.com/">
+      darshan
+    </a>
+  </p>
+
+  
+  <i
+class="bi bi-brightness-high theme-toggle text-blue-500 hover:text-blue-700 dark:text-yellow-300 dark:hover:text-yellow-500 cursor-pointer text-lg mr-9 sm:mr-0"
+onclick="toggleTheme()"
+></i>
+
+
+</footer>
+
+  </div>
+  <div class="col-span-3 relative">
+    
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion active">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-person"></i>
+          À propos de moi</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        
+        
+      >
+        <div class="markdownify-container">
+  
+    <p class="my-2">
+      Étudiante passionnée en Systèmes Embarqués et Services Numériques à l&rsquo;INPT Rabat. Je m&rsquo;intéresse à l&rsquo;IoT, au développement web et aux systèmes de contrôle.
+    </p>
+  
+    <p class="my-2">
+      Toujours motivée par les défis techniques et curieuse d&rsquo;apprendre de nouvelles technologies.
+    </p>
+  
+</div>
+      </div>
+    </div>
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-briefcase"></i>
+          Expériences</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        
+      >
+        
+<h4 style="text-decoration: underline">Membre d&#39;équipe — Projet IoT</h4>
+<p class="mb-0">
+  2026 &middot;
+  
+  Projet académique de groupe
+  
+</p>
+
+
+<ul class="my-2 ms-4 prose prose-stone dark:prose-invert max-w-none list-disc list-outside pl-6">
+  
+  <li class="marker:text-gray-700 dark:marker:text-gray-200">Développement d&rsquo;un système IoT de surveillance des températures de réfrigérateurs industriels.</li>
+  
+</ul>
+ 
+<h4 style="text-decoration: underline">Membre d&#39;équipe — Projet RFID</h4>
+<p class="mb-0">
+  2026 &middot;
+  
+  Projet académique de groupe
+  
+</p>
+
+
+<ul class="my-2 ms-4 prose prose-stone dark:prose-invert max-w-none list-disc list-outside pl-6">
+  
+  <li class="marker:text-gray-700 dark:marker:text-gray-200">Conception d&rsquo;un système de gestion d&rsquo;accès via RFID avec intégration Google Sheets et base de données.</li>
+  
+</ul>
+ 
+
+      </div>
+    </div>
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-mortarboard"></i>
+          Formation</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        
+      >
+        
+
+<h4 style="text-decoration: underline;">Cycle Ingénieur — Systèmes Embarqués et Services Numériques</h4>
+<p >2026 &middot; INPT Rabat</p>
+
+
+
+      </div>
+    </div>
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-kanban"></i>
+          Projets</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        
+      >
+        
+<h4>
+  <a href="">Amélioration de la performance des barrages hydroélectriques par régulation de débit</a>
+</h4>
+<p class="markdownify indent-8 mb-2">Projet individuel — Optimisation des performances des barrages hydroélectriques via un système de régulation de débit.</p>
+
+<h4>
+  <a href="">Projet RFID : Gestion de l&#39;accès et des enregistrements</a>
+</h4>
+<p class="markdownify indent-8 mb-2">Projet de groupe — Système de gestion d&rsquo;accès basé sur RFID avec intégration Google Sheets et base de données.</p>
+
+<h4>
+  <a href="">Système IoT de Surveillance des Températures de Réfrigérateurs Industriels</a>
+</h4>
+<p class="markdownify indent-8 mb-2">Projet de groupe — Application web IoT pour la surveillance en temps réel des températures avec alertes.</p>
+
+
+      </div>
+    </div>
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-list-check"></i>
+          Compétences</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        id="skill-panel"
+        
+        
+      >
+        <script>
+  let elem = document.querySelector("#skill-panel");
+  if (elem) {
+  let skillPanel = elem.previousElementSibling;
+  skillPanel.addEventListener("click", function() {
+    let skillBars = document.querySelectorAll("#skill-percent");
+    skillBars.forEach(elem => {
+      elem.style.width = elem.classList[0];
+    });
+  });
+}
+</script>
+
+<code>C</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="20% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+<code>Python</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="65% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+<code>HTML / CSS / JavaScript</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="50% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+<code>IoT &amp; Arduino</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="35% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+<code>Bases de données</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="50% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+<code>Git &amp; GitHub</code>
+<div class="w-full mt-1 mb-3 border border-black dark:border-gray-300 rounded-sm" style="height: 1.1rem;">
+  <div id="skill-percent" class="40% bg-blue-500 dark:bg-yellow-700 h-full rounded-sm" style="width: 0; transition: all 0.5s;"></div>
+</div>
+
+
+      </div>
+    </div>
+    
+    <div class="px-2">
+      <h2 class="mb-0 accordion">
+        
+        <p onclick="expandAccordion(this)" style="cursor: pointer">
+          <i class="bi bi-controller"></i>
+          Centres d&rsquo;intérêt</p>
+      </h2>
+
+      <div
+        class="panel overflow-hidden px-2 ml-2 mb-1"
+        
+        
+      >
+        <ul class="pl-0">
+  
+  <li class="list-unstyled mb-2">Dessin</li>
+  
+  <li class="list-unstyled mb-2">Photographie</li>
+  
+  <li class="list-unstyled mb-2">Lecture</li>
+  
+  <li class="list-unstyled mb-2">Sport</li>
+  
+</ul>
+
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+    </main>
+    
+  </body>
+</html>

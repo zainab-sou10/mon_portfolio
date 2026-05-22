@@ -1,0 +1,10 @@
+{
+  "title": "Centres d'intérêt",
+  "icon": "bi bi-controller",
+  "list": [
+    {"hobby": "Dessin"},
+    {"hobby": "Photographie"},
+    {"hobby": "Lecture"},
+    {"hobby": "Sport"}
+  ]
+}

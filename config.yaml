@@ -1,0 +1,19 @@
+baseURL: "https://zainab-sou10.github.io/"
+languageCode: "fr-FR"
+title: "Zainab Soufary | Portfolio"
+theme: "aafu"
+
+params:
+  theme:
+    mainTheme: "dark"
+    singlePage: true
+
+  accordion:
+    - item: "about_me"
+      expand: true
+    - item: "experiences"
+    - item: "education"
+    - item: "projects"
+    - item: "skills"
+      panel_id: "skill-panel"
+    - item: "hobbies"
